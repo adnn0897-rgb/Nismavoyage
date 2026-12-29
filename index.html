@@ -3,18 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agence de voyage à Meknès | Nisma Voyage — Vols, Omra, Séjours & Circuits</title>
-<meta name="description" content="Nisma Voyage, agence de voyage à Meknès, Bd Moulay Youssef : billet d'avion pas cher à Meknès, réservation de vol, Omra, séjour organisé, circuits touristiques au Maroc et voyage sur mesure. Devis clair sur WhatsApp au +212 6 60 99 00 44.">
+<title>Agence de voyage à Meknès | Nisma Voyage — Omra &amp; Vols</title>
+<meta name="description" content="Nisma Voyage, agence de voyage à Meknès (Bd Moulay Youssef) : vols pas chers, Omra organisée, séjours et circuits sur mesure. Devis WhatsApp au +212 6 60 99 00 44.">
 <meta name="keywords" content="agence de voyage Meknes, agence voyage Bd Moulay Youssef Meknes, billet avion pas cher Meknes, reservation vol Meknes, sejour organise Meknes, omra Meknes agence de voyage, circuits touristiques Maroc depart Meknes, voyage sur mesure Meknes">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://nismavoyage.vercel.app/">
+<link rel="alternate" hreflang="fr-MA" href="https://nismavoyage.vercel.app/">
+<link rel="alternate" hreflang="x-default" href="https://nismavoyage.vercel.app/">
+<meta name="geo.region" content="MA-03">
+<meta name="geo.placename" content="Meknès">
+<meta name="geo.position" content="33.895062;-5.543813">
+<meta name="ICBM" content="33.895062, -5.543813">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="images/omra-kaaba.jpg" fetchpriority="high">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_MA">
 <meta property="og:site_name" content="Nisma Voyage">
 <meta property="og:title" content="Nisma Voyage — Agence de voyage à Meknès">
 <meta property="og:description" content="Vols, Omra, séjours organisés et circuits sur mesure, au départ de Meknès. Demandez votre devis sur WhatsApp.">
 <meta property="og:url" content="https://nismavoyage.vercel.app/">
-<meta property="og:image" content="https://nismavoyage.vercel.app/images/vol-avion.jpg">
+<meta property="og:image" content="https://nismavoyage.vercel.app/images/omra-kaaba.jpg">
+<meta property="og:image:alt" content="Omra organisée depuis Meknès avec Nisma Voyage">
+<meta property="og:image:width" content="1100">
+<meta property="og:image:height" content="733">
+<meta name="twitter:title" content="Agence de voyage à Meknès | Nisma Voyage">
+<meta name="twitter:description" content="Vols, Omra organisée, séjours et circuits sur mesure au départ de Meknès. Devis clair sur WhatsApp.">
+<meta name="twitter:image" content="https://nismavoyage.vercel.app/images/omra-kaaba.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1736">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,29 +38,156 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "TravelAgency",
-  "name": "Nisma Voyage",
-  "url": "https://nismavoyage.vercel.app/",
-  "telephone": "+212660990044",
-  "priceRange": "Sur devis",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "N12 Étage, Bureau, 2 Bd Moulay Youssef",
-    "addressLocality": "Meknès",
-    "postalCode": "50000",
-    "addressCountry": "MA"
-  },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=VFW4%2B2F+Mekn%C3%A8s",
-  "openingHoursSpecification": [
-    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"19:00"},
-    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"13:00"}
-  ],
-  "areaServed": ["Meknès","Fès","Casablanca","Maroc"],
-  "makesOffer": [
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Réservation de vols au départ de Meknès"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Omra organisée depuis Meknès"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Séjours et circuits touristiques sur mesure"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Hôtels et transferts"}}
+  "@graph": [
+    {
+      "@type": "TravelAgency",
+      "@id": "https://nismavoyage.vercel.app/#agence",
+      "name": "Nisma Voyage",
+      "description": "Agence de voyage à Meknès : vols, Omra organisée, séjours, circuits touristiques au Maroc et voyages sur mesure.",
+      "url": "https://nismavoyage.vercel.app/",
+      "telephone": "+212660990044",
+      "priceRange": "Sur devis",
+      "image": "https://nismavoyage.vercel.app/images/omra-kaaba.jpg",
+      "logo": "https://nismavoyage.vercel.app/logo-nisma-voyage-transparent.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "N12 Étage, Bureau, 2 Bd Moulay Youssef",
+        "addressLocality": "Meknès",
+        "postalCode": "50000",
+        "addressCountry": "MA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.895062,
+        "longitude": -5.543813
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Nisma+Voyage%2C+2+Bd+Moulay+Youssef%2C+Mekn%C3%A8s+50000",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      ],
+      "areaServed": [
+        "Meknès",
+        "Fès",
+        "Casablanca",
+        "Maroc"
+      ],
+      "knowsAbout": [
+        "Omra organisée",
+        "Billets d'avion",
+        "Séjours organisés",
+        "Circuits touristiques au Maroc",
+        "Voyage sur mesure",
+        "Hôtels et transferts"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nismavoyage.vercel.app/#site",
+      "url": "https://nismavoyage.vercel.app/",
+      "name": "Nisma Voyage",
+      "inLanguage": "fr-MA",
+      "publisher": {
+        "@id": "https://nismavoyage.vercel.app/#agence"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quels documents faut-il pour voyager ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un passeport en cours de validité (souvent 6 mois après la date de retour selon la destination) et, pour certains pays, un visa. Nous vérifions avec vous la liste exacte dès la demande de devis, y compris pour l'Omra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vous aidez pour les demandes de visa ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, nous vous aidons à constituer le dossier (formulaires, réservations, justificatifs) et à prendre rendez-vous. La décision finale appartient toujours au consulat du pays de destination."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je modifier ou annuler ma réservation ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les conditions dépendent de la compagnie aérienne et de l'hôtel choisis. Elles sont indiquées sur votre devis avant paiement, et nous nous occupons des démarches de modification pour vous."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment se passe le paiement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Après validation du devis, un acompte confirme la réservation et le solde est réglé avant le départ. Les modalités exactes vous sont précisées par écrit pour chaque voyage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les départs se font-ils uniquement de Meknès ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nos circuits et groupes partent de Meknès, mais les vols et séjours peuvent aussi partir de Fès, Casablanca, Rabat ou Tanger selon les disponibilités et les tarifs."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Voyages Nisma Voyage au départ de Meknès",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Omra organisée depuis Meknès"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Séjour à Istanbul"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Séjour à Dubaï"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "City break à Paris"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Circuit du Sud du Maroc au départ de Meknès"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Voyage sur mesure"
+        }
+      ]
+    }
   ]
 }
 </script>
@@ -364,7 +506,7 @@ footer{background:#081129;color:#B9CBEA;padding:3.4rem 0 2rem}
           <svg class="route-svg" viewBox="0 0 560 560" preserveAspectRatio="none" aria-hidden="true"><path d="M40,470 C150,330 210,430 300,300 S470,140 540,90"/></svg>
           <div class="orbit-ring" aria-hidden="true"></div>
           <figure class="layer card3d card-main" data-depth="14">
-            <img src="images/omra-kaaba.jpg" alt="La Kaaba à La Mecque — Omra organisée depuis Meknès">
+            <img src="images/omra-kaaba.jpg" width="1100" height="733" fetchpriority="high" alt="La Kaaba à La Mecque — Omra organisée depuis Meknès">
             <figcaption>Omra organisée<span>La Mecque &amp; Médine · groupe ou sur mesure</span></figcaption>
           </figure>
           <figure class="layer card3d card-plane" data-depth="34">
@@ -598,14 +740,25 @@ footer{background:#081129;color:#B9CBEA;padding:3.4rem 0 2rem}
           </table>
           <div style="display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem">
             <a class="btn wa" href="https://wa.me/212660990044?text=Bonjour%20Nisma%20Voyage%2C%20je%20souhaite%20des%20informations%20pour%20un%20voyage." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
-            <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=VFW4%2B2F+Mekn%C3%A8s" target="_blank" rel="noopener">Itinéraire</a>
+            <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=Nisma+Voyage%2C+2+Bd+Moulay+Youssef%2C+Mekn%C3%A8s+50000" target="_blank" rel="noopener">Itinéraire</a>
           </div>
         </div>
         <div class="map-box reveal">
           <iframe title="Carte Google Maps — Nisma Voyage, 2 Bd Moulay Youssef, Meknès"
-            src="https://www.google.com/maps?q=VFW4%2B2F%20Mekn%C3%A8s&output=embed"
+            src="https://www.google.com/maps?q=Nisma+Voyage%2C+2+Bd+Moulay+Youssef%2C+Mekn%C3%A8s+50000&output=embed"
             loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0" aria-label="Agence de voyage à Meknès">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Votre agence de voyage à Meknès</p>
+        <h2>Billet d'avion, Omra et séjour organisé, sans quitter Meknès.</h2>
+        <p>Depuis notre bureau du boulevard Moulay Youssef, nous réservons vos <strong>vols au départ de Meknès, Fès et Casablanca</strong>, organisons votre <strong>Omra depuis Meknès</strong> en groupe ou sur mesure, et construisons <strong>séjours organisés, circuits touristiques au Maroc et voyages sur mesure</strong> selon votre budget. Un devis écrit et détaillé avant tout paiement, puis un accompagnement sur WhatsApp jusqu'au retour.</p>
+        <p style="margin-top:1rem"><a class="link-btn" href="omra-meknes/">Omra à Meknès →</a> &nbsp;·&nbsp; <a class="link-btn" href="billets-avion-meknes/">Billet d'avion pas cher à Meknès →</a> &nbsp;·&nbsp; <a class="link-btn" href="sejours-organises-meknes/">Séjours organisés départ Meknès →</a> &nbsp;·&nbsp; <a class="link-btn" href="circuits-maroc-meknes/">Circuits Maroc départ Meknès →</a> &nbsp;·&nbsp; <a class="link-btn" href="contact/">Contact et itinéraire →</a></p>
       </div>
     </div>
   </section>
@@ -622,8 +775,11 @@ footer{background:#081129;color:#B9CBEA;padding:3.4rem 0 2rem}
         <h4>Voyager</h4>
         <ul>
           <li><a href="#demande">Demande de devis</a></li>
-          <li><a href="#voyages">Nos voyages</a></li>
-          <li><a href="#services">Services</a></li>
+          <li><a href="omra-meknes/">Omra à Meknès</a></li>
+          <li><a href="billets-avion-meknes/">Billet d'avion Meknès</a></li>
+          <li><a href="sejours-organises-meknes/">Séjours organisés</a></li>
+          <li><a href="circuits-maroc-meknes/">Circuits Maroc</a></li>
+          <li><a href="contact/">Contact à Meknès</a></li>
           <li><a href="#faq">Questions pratiques</a></li>
         </ul>
       </div>
